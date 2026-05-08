@@ -8,13 +8,13 @@ The repository includes code for preprocessing, model training, evaluation, and 
 
 The raw dataset used for this paper is Spotify's Million Playlist Dataset in 2020. The link to download is here: https://www.kaggle.com/datasets/himanshuwagh/spotify-million
 
-The pre-trained model dataset is here:
+The pre-trained model dataset is here: https://drive.google.com/uc?export=download&id=1-PTPkkxLwjxxDHmbiOEYAD0dG-G3ODzV
 
-# To use the pre-trained model:
+# To use the pre-trained model (Recommended):
 
 ## 1. Download and extract the pre-trained model
 
-Download the pre-trained model from here: 
+Download the pre-trained model from here: https://drive.google.com/uc?export=download&id=1-PTPkkxLwjxxDHmbiOEYAD0dG-G3ODzV
 
 
 

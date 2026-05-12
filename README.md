@@ -2,7 +2,9 @@
 
 This repository contains the implementation of an improved approach to **playlist generation using language models**. This method leverages the **popularity penalization** and **maximal marginal relevance** to generate a more novel playlist rather than ranking the top 50 most frequently occuring songs, which sometimes results in the Matthew Effect. Through the introduction of more metrics in recommendation, we have came up with a more intelligent recommendation system for playlists. This significantly contributes to the research of advancing web intelligence systems through using more context-aware features, user preference modeling and adaptive data-driven personalization.
 
-The repository includes code for preprocessing, model training, evaluation, and generating recommendations. For more detail, please refer to the [paper](https://github.com/mayuanxin1234/CS274-Final-Project/blob/main/final%20paper.pdf) included in this repository. 
+The repository includes code for preprocessing, model training, evaluation, and generating recommendations. For more detail, please refer to the [paper](https://github.com/mayuanxin1234/CS274-Final-Project/blob/main/final%20paper.pdf) and [slides]() included in this repository. 
+
+<a href="https://docs.google.com/presentation/d/1z0A0_Htp6L7Sf7AOXW5ib8gxgfDFFSzCyASRejQry3E/edit?usp=sharing"><img width="605" height="334" alt="Presentation @RecSys2025" src="https://github.com/user-attachments/assets/9a366394-2cde-47ec-9988-8ad6780813fc" /></a>
 
 ## Dataset used
 

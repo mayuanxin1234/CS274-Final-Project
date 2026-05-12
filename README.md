@@ -4,6 +4,8 @@ This repository contains the implementation of an improved approach to **playlis
 
 The repository includes code for preprocessing, model training, evaluation, and generating recommendations. For more detail, please refer to the [paper](https://github.com/mayuanxin1234/CS274-Final-Project/blob/main/final%20paper.pdf) and [slides](https://github.com/mayuanxin1234/CS274-Final-Project/blob/main/CS274%20Final%20Project%20Presentation.pptx) included in this repository. 
 
+Please find the presentation video [here](https://youtu.be/C_Izqi5WKOo) https://youtu.be/C_Izqi5WKOo
+
 ## Dataset used
 
 The raw dataset used for this paper is Spotify's Million Playlist Dataset in 2020. The link to download is here: https://www.kaggle.com/datasets/himanshuwagh/spotify-million

@@ -16,7 +16,7 @@ The pre-trained model dataset is here: https://drive.google.com/uc?export=downlo
 
 ## 1. Download and extract the pre-trained model
 
-Download the pre-trained model from here: https://drive.google.com/uc?export=download&id=1-PTPkkxLwjxxDHmbiOEYAD0dG-G3ODzV
+Download the pre-trained model from here: https://drive.google.com/file/d/1-PTPkkxLwjxxDHmbiOEYAD0dG-G3ODzV/view?usp=sharing
 
 
 

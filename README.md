@@ -10,7 +10,7 @@ Please find the presentation video [here](https://youtu.be/C_Izqi5WKOo) https://
 
 The raw dataset used for this paper is Spotify's Million Playlist Dataset in 2020. The link to download is here: https://www.kaggle.com/datasets/himanshuwagh/spotify-million
 
-The pre-trained model dataset is here: https://drive.google.com/uc?export=download&id=1-PTPkkxLwjxxDHmbiOEYAD0dG-G3ODzV
+The pre-trained model dataset is here: https://drive.google.com/file/d/1-PTPkkxLwjxxDHmbiOEYAD0dG-G3ODzV/view?usp=sharing
 
 # To use the pre-trained model (Recommended):
 
